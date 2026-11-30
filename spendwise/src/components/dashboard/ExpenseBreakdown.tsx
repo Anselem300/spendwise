@@ -66,8 +66,9 @@ export default function ExpenseBreakdown({
                 <div className="mb-2 flex flex-wrap items-baseline justify-between gap-2 text-sm">
                   <span className="font-medium text-slate-800">{category}</span>
                   <span className="text-slate-600">
-                    {formatCurrency(amount)} · {percentage.toFixed(1)}%
-                  </span>
+  {formatCurrency(amount)} ·{" "}
+  <span className="text-green-600">{percentage.toFixed(1)}%</span>
+</span>
                 </div>
                 <div
                   role="progressbar"
