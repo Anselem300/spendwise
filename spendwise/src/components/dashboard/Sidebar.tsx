@@ -29,6 +29,10 @@ const upcomingFeatures = [
 export default function Sidebar() {
   const [isOpen, setIsOpen] = useState(false);
 
+  // This is the sidebar component that is used in the dashboard layout. 
+  // It includes navigation links, upcoming features, and a footer with help and settings links. 
+  // The sidebar is responsive and can be toggled open or closed on mobile devices.
+
   return (
     <>
       {/* Mobile menu button */}

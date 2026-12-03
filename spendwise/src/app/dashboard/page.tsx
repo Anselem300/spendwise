@@ -10,6 +10,9 @@ import TransactionManager from "@/components/dashboard/TransactionManager";
 async function DashboardContent() {
   const user = await getCurrentUser();
 
+  // This is the DashboardContent component that fetches the current user and renders the dashboard 
+  // layout.
+
   if (!user) {
     redirect("/login");
   }

@@ -26,6 +26,8 @@ async function AuthRedirect() {
   return null;
 }
 
+// This is the HomePage component that serves as the landing page for the SpendWise application.
+
 export const instant = false;
 
 export default function HomePage() {

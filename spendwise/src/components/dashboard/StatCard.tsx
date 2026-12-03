@@ -33,6 +33,9 @@ export default function StatCard({
 }: StatCardProps) {
   const styles = colorStyles[color];
 
+  // This is the StatCard component that displays a summary of a financial statistic, 
+  // such as total income, total expenses, or net savings.
+
   return (
     <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:shadow-md">
       <div className="flex items-center justify-between">

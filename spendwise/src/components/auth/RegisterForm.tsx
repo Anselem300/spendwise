@@ -10,6 +10,8 @@ interface ApiResponse {
   message: string;
 }
 
+// This is the RegisterForm component that handles user registration.
+
 export default function RegisterForm() {
   const router = useRouter();
 

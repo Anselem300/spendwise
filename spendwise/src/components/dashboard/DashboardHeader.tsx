@@ -7,6 +7,10 @@ interface DashboardHeaderProps {
   email: string;
 }
 
+// This is the dashboard feature header that is sticky at the top of the page.
+//  It includes a title, a subtitle, a notifications button, and a user profile section with a 
+// logout button.
+
 export default function DashboardHeader({
   name,
   email,

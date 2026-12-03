@@ -12,6 +12,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// This is the RootLayout component that wraps the entire application. 
+// It sets up the HTML structure, applies global styles, and includes metadata for the application. 
+// The layout uses custom fonts from Google Fonts (Geist Sans and Geist Mono) and ensures that 
+// the body takes up the full height of the viewport.
+
 export const metadata: Metadata = {
   title: "SpendWise | Personal Expense Tracker",
   description:

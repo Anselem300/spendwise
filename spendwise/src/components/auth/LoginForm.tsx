@@ -10,6 +10,8 @@ interface ApiResponse {
   message: string;
 }
 
+// This is the LoginForm component that handles user login.
+
 export default function LoginForm() {
   const router = useRouter();
 

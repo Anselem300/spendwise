@@ -21,6 +21,8 @@ export default function ExpenseBreakdown({
   const breakdown = getExpenseBreakdown(transactions);
   const totalExpenses = breakdown.reduce((sum, item) => sum + item.amount, 0);
 
+  // This is the ExpenseBreakdown component that displays a breakdown of expenses by category.
+
   return (
     <section
       aria-labelledby="expense-breakdown-title"

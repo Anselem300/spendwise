@@ -103,6 +103,10 @@ function formatDate(date: string): string {
   }).format(new Date(date));
 }
 
+// This is the TransactionManager component that manages the state and logic for adding, 
+// editing, deleting, and filtering transactions. 
+// It also displays a summary of financial statistics and an expense breakdown by category.
+
 export default function TransactionManager() {
   const [transactions, setTransactions] = useState<Transaction[]>([]);
   const [form, setForm] = useState<TransactionForm>(createEmptyForm);

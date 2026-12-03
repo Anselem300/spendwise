@@ -8,6 +8,8 @@ export default function LogoutButton() {
   const router = useRouter();
   const [loading, setLoading] = useState(false);
 
+  // This is the LogoutButton component that handles user logout.
+
   async function handleLogout() {
     setLoading(true);
 
